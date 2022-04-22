@@ -15,8 +15,7 @@ International Business Machines Corp. es una empresa de tecnología de la inform
 ### Tipos:
 
 - **Public Cloud**: La nube pública de IBM se creó sobre una base de software de código abierto. Los empleados de IBM Cloud han sido importantes contribuyentes desde hace mucho tiempo a proyectos clave nativos y de código abierto de la nube, incluidos Kubernetes , Istio y Knative. 
-
-`La fuerza del compromiso de IBM con el ecosistema de código abierto proporciona a sus clientes de la nube herramientas de desarrollo flexibles y acceso a recursos sin depender de un proveedor.`
+La fuerza del compromiso de IBM con el ecosistema de código abierto proporciona a sus clientes de la nube herramientas de desarrollo flexibles y acceso a recursos sin depender de un proveedor.
 
     - #### Servicios de nube pública:
       - **Infraestructura como servicio (IaaS)**: en IaaS , el proveedor de nube pública ofrece acceso a recursos informáticos, de red y de 
@@ -57,7 +56,7 @@ IBM Cloud Satellite lo ayuda a implementar y ejecutar aplicaciones de manera uni
 
 ### Características IBM Cloud:
 
-Con la computación en la nube de IBM, las empresas y organizaciones pueden elegir entre muchos recursos, que se construyen para las necesidades informáticas de alto rendimiento, como:
+`Con la computación en la nube de IBM, las empresas y organizaciones pueden elegir entre muchos recursos, que se construyen para las necesidades informáticas de alto rendimiento`, como:
 
 - Implementar y acceder a recursos de TI virtualizados, incluidos no solo el almacenamiento en la nube, sino también la red y la potencia informática.
 - Elegir entre servidores bare-metal o virtuales (PaaS) basados ​​en la plataforma en la nube Cloud Foundry.
