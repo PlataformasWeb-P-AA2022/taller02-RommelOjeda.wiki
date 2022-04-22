@@ -44,16 +44,12 @@ IBM Cloud Satellite lo ayuda a implementar y ejecutar aplicaciones de manera uni
    - #### Casos de uso para la Distributed Cloud:
       - **Visibilidad y capacidad de gestión mejoradas de nube híbrida/nube múltiple**:  la nube distribuida puede ayudar a cualquier organización a 
         obtener un mayor control sobre su infraestructura de nube
-----
       - **Escalabilidad y agilidad eficientes y rentables**:  es costoso y lleva mucho tiempo expandir un centro de datos dedicado o construir nuevas 
         ubicaciones de centros de datos en diferentes geografías.
-----
       - **Cumplimiento normativo local o de la industria más sencillo**:   muchas normas de privacidad de datos especifican que la información personal 
         de un usuario no puede viajar fuera del país del usuario.
-----
       - **Entrega de contenido más rápida**:  una red de entrega de contenido (CDN) implementada en una nube distribuida puede mejorar el rendimiento del 
         contenido de transmisión de video
-----
       - **IoT, (IA) y aplicaciones de aprendizaje automático**:  la videovigilancia, la automatización de la fabricación, los automóviles autónomos, las 
         aplicaciones de atención médica, los edificios inteligentes y otras aplicaciones dependen del análisis de datos en tiempo real que no pueden 
         esperar a que los datos viajen a una nube central. centro y espalda.
@@ -63,7 +59,13 @@ IBM Cloud Satellite lo ayuda a implementar y ejecutar aplicaciones de manera uni
 `Con la computación en la nube de IBM, las empresas y organizaciones pueden elegir entre muchos recursos, que se construyen para las necesidades informáticas de alto rendimiento`, como:
 
 - Implementar y acceder a recursos de TI virtualizados, incluidos no solo el almacenamiento en la nube, sino también la red y la potencia informática.
+
+----
+
 - Elegir entre servidores bare-metal o virtuales (PaaS) basados ​​en la plataforma en la nube Cloud Foundry.
+
+----
+
 - Los desarrolladores pueden utilizar los servicios de nube de IBM para programar e implementar muchos tipos de aplicaciones, ya sea en la nube pública o 
   en las instalaciones.
 - Admite los lenguajes de programación y scripts más populares, incluidos Python, PHP, Java, Node.js, etc.
