@@ -19,3 +19,5 @@ International Business Machines Corp. es una empresa de tecnología de la inform
     - #### Servicios de nube pública:
       - **Infraestructura como servicio (IaaS)**: en IaaS , el proveedor de nube pública ofrece acceso a recursos informáticos, de red y de 
         almacenamiento fundamentales bajo demanda a través de la Internet pública o a través de conexiones dedicadas.
+      - **Plataforma como servicio (PaaS)**: PaaS proporciona a los desarrolladores de aplicaciones una plataforma completa, que incluye todo el 
+        hardware, el software y la infraestructura necesarios, sobre la cual se pueden construir, ejecutar y administrar las aplicaciones. 
