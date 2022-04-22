@@ -21,5 +21,5 @@ International Business Machines Corp. es una empresa de tecnología de la inform
         almacenamiento fundamentales bajo demanda a través de la Internet pública o a través de conexiones dedicadas.
       - **Plataforma como servicio (PaaS)**: PaaS proporciona a los desarrolladores de aplicaciones una plataforma completa, que incluye todo el 
         hardware, el software y la infraestructura necesarios, sobre la cual se pueden construir, ejecutar y administrar las aplicaciones. 
-      - **Software como servicio (SaaS): Con SaaS, los usuarios reciben acceso a aplicaciones de software alojadas en la nube. En lugar de instalarse en 
-        dispositivos locales, estas aplicaciones residen en la nube y se accede a ellas a través de un navegador web o mediante una API.
+      - **Software como servicio (SaaS)**: Con SaaS, los usuarios reciben acceso a aplicaciones de software alojadas en la nube. En lugar de instalarse 
+        en dispositivos locales, estas aplicaciones residen en la nube y se accede a ellas a través de un navegador web o mediante una API.
