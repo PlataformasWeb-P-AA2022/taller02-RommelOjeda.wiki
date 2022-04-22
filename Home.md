@@ -54,3 +54,10 @@ IBM Cloud Satellite lo ayuda a implementar y ejecutar aplicaciones de manera uni
         esperar a que los datos viajen a una nube central. centro y espalda.
 
 ### Características IBM Cloud:
+
+- **EFICIENCIA**: Lanzar tus aplicaciones al mercado rápidamente, sin preocuparse por los costes de infraestructura.
+- **ESCALABILIDAD**: La infraestructura cloud se escala on demand para dar soporte a las cargas de trabajo fluctuantes.
+- **ALMACENAMIENTO**: Soluciones de almacenamiento público, privado o híbrido, en función de las necesidades.
+- **SEGURIDAD**: Los fallos de hardware no provocan la pérdida de datos gracias a los sistemas de seguridad en red.
+- **FLEXIBILIDAD**: Ajusta tus servicios según las necesidades y personaliza las aplicaciones desde cualquier sitio.
+- **AHORRO**: Utiliza recursos remotos, las organizaciones se ahorran el coste de los servidores y otros equipos.
