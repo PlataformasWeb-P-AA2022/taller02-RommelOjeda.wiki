@@ -39,3 +39,16 @@ Las soluciones de nube híbrida de IBM Cloud ofrecen flexibilidad y portabilidad
 
 - **Distributed Cloud**:La nube distribuida es un  servicio de computación en la nube pública que le permite ejecutar la infraestructura de la nube pública en múltiples ubicaciones diferentes, no solo en la infraestructura de su proveedor de la nube sino también en las instalaciones
 IBM Cloud Satellite lo ayuda a implementar y ejecutar aplicaciones de manera uniforme en todos los entornos locales, de computación perimetral y de nube pública de cualquier proveedor de nube. 
+
+   - #### Casos de uso para la Distributed Cloud:
+      - **Visibilidad y capacidad de gestión mejoradas de nube híbrida/nube múltiple**:  la nube distribuida puede ayudar a cualquier organización a 
+        obtener un mayor control sobre su infraestructura de nube
+      - **Escalabilidad y agilidad eficientes y rentables**:  es costoso y lleva mucho tiempo expandir un centro de datos dedicado o construir nuevas 
+        ubicaciones de centros de datos en diferentes geografías.
+      - **Cumplimiento normativo local o de la industria más sencillo**:   muchas normas de privacidad de datos especifican que la información personal 
+        de un usuario no puede viajar fuera del país del usuario.
+      - **Entrega de contenido más rápida**:  una red de entrega de contenido (CDN) implementada en una nube distribuida puede mejorar el rendimiento del 
+        contenido de transmisión de video
+      - **IoT, (IA) y aplicaciones de aprendizaje automático**:  la videovigilancia, la automatización de la fabricación, los automóviles autónomos, las 
+        aplicaciones de atención médica, los edificios inteligentes y otras aplicaciones dependen del análisis de datos en tiempo real que no pueden 
+        esperar a que los datos viajen a una nube central. centro y espalda.
