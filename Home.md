@@ -25,4 +25,14 @@ International Business Machines Corp. es una empresa de tecnología de la inform
         en dispositivos locales, estas aplicaciones residen en la nube y se accede a ellas a través de un navegador web o mediante una API.
 
 - **Hybrid Cloud**:La nube híbrida integra servicios de nube pública , servicios de nube privada e infraestructura local  y proporciona portabilidad de aplicaciones, gestión y orquestación en los tres. El resultado es un entorno informático distribuido único, unificado y flexible en el que una organización puede ejecutar y escalar sus cargas de trabajo tradicionales o nativas de la nube en el modelo informático más adecuado.
-Las soluciones de nube híbrida de IBM Cloud ofrecen flexibilidad y portabilidad tanto para aplicaciones como para datos. Linux, Kubernetes y los contenedores son compatibles con la pila de nube híbrida y se combinan con Red Hat OpenShift para crear una plataforma común que conecta los recursos locales y de la nube.
+Las soluciones de nube híbrida de IBM Cloud ofrecen flexibilidad y portabilidad tanto para aplicaciones como para datos.
+
+    - #### Beneficios de una plataforma de Hybrid Cloud:
+      - **Productividad mejorada del desarrollador**: una plataforma de nube híbrida unificada puede ayudar a expandir la adopción de metodologías Agile 
+        y DevOps  , y permitir que los equipos de desarrollo desarrollen una vez e implementen en todas las nubes.
+      - **Mayor eficiencia de la infraestructura**: con un control más granular sobre los recursos, los equipos de desarrollo y operaciones de TI pueden 
+        optimizar el gasto en servicios de nube pública, nubes privadas y proveedores de nube. 
+      - **Cumplimiento normativo y seguridad mejorados**: una plataforma unificada permite a una organización aprovechar las mejores tecnologías de 
+        seguridad en la nube y cumplimiento normativo e implementar la seguridad y el cumplimiento en todos los entornos de manera coherente.
+      - **Aceleración general del negocio**: esto incluye ciclos de desarrollo de productos más cortos; innovación acelerada y tiempo de 
+        comercialización; respuesta más rápida a los comentarios de los clientes; entrega más rápida de aplicaciones más cerca del cliente
