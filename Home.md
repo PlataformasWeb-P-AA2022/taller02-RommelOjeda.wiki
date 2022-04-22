@@ -8,4 +8,4 @@
 ### Tipos, características y productos de servicios en la nube que ofrecen **Google** y **IBM**
 
 - ### **IBM**: 
-![alt text](https://w7.pngwing.com/pngs/673/482/png-transparent-ibm-logo-sco-group-inc-v-international-business-machines-corp-github-computer-software-ibm-purple-text-logo.png "Logo IBM")
+![alt text](https://assets.cloud.im/prod/ux1/images/logos/ibm/ibm-2x.png "Logo IBM")
