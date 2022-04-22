@@ -7,4 +7,5 @@
 
 ### Tipos, características y productos de servicios en la nube que ofrecen **Google** y **IBM**
 
-- [x] #IBM
+### **IBM**: 
+![alt text](https://logodownload.org/wp-content/uploads/2014/04/ibm-logo-0.png "Logo IBM")
