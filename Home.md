@@ -36,3 +36,6 @@ Las soluciones de nube híbrida de IBM Cloud ofrecen flexibilidad y portabilidad
         seguridad en la nube y cumplimiento normativo e implementar la seguridad y el cumplimiento en todos los entornos de manera coherente.
       - **Aceleración general del negocio**: esto incluye ciclos de desarrollo de productos más cortos; innovación acelerada y tiempo de 
         comercialización; respuesta más rápida a los comentarios de los clientes; entrega más rápida de aplicaciones más cerca del cliente
+
+- **Distributed Cloud**:La nube distribuida es un  servicio de computación en la nube pública que le permite ejecutar la infraestructura de la nube pública en múltiples ubicaciones diferentes, no solo en la infraestructura de su proveedor de la nube sino también en las instalaciones
+IBM Cloud Satellite lo ayuda a implementar y ejecutar aplicaciones de manera uniforme en todos los entornos locales, de computación perimetral y de nube pública de cualquier proveedor de nube. 
