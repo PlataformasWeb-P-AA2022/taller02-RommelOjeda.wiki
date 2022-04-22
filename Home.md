@@ -52,3 +52,5 @@ IBM Cloud Satellite lo ayuda a implementar y ejecutar aplicaciones de manera uni
       - **IoT, (IA) y aplicaciones de aprendizaje automático**:  la videovigilancia, la automatización de la fabricación, los automóviles autónomos, las 
         aplicaciones de atención médica, los edificios inteligentes y otras aplicaciones dependen del análisis de datos en tiempo real que no pueden 
         esperar a que los datos viajen a una nube central. centro y espalda.
+
+### Características IBM Cloud:
