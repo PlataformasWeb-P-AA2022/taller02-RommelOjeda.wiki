@@ -8,4 +8,4 @@
 ### Tipos, características y productos de servicios en la nube que ofrecen **Google** y **IBM**
 
 ### **IBM**: 
-![alt text](https://logodownload.org/wp-content/uploads/2014/04/ibm-logo-0.png "Logo IBM")
+![alt text](https://www.freepnglogos.com/uploads/ibm-logo-png/ibm-logo-png-transparent-svg-vector-bie-supply-3.png "Logo IBM")
