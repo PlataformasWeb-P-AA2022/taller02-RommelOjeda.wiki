@@ -69,8 +69,9 @@ Con la computación en la nube de IBM, las empresas y organizaciones pueden eleg
 - Implementar un enfoque de precios de pago por uso.
 
 ### Productos de servicios en la nube:
-- **Productos recomendados**: Recomendaciones basadas en recursos de su cuenta y sus interacciones en IBM Cloud
-- **IA / Aprendizaje automático**:Productos que permiten que los sistemas aprendan de datos en lugar de que lo hagan a través de programación explícita.
+- ***Productos recomendados***: Recomendaciones basadas en recursos de su cuenta y sus interacciones en IBM Cloud
+- ***IA / Aprendizaje automático***:Productos que permiten que los sistemas aprendan de datos en lugar de que lo hagan a través de programación 
+  explícita.
 - **Analítica**: Productos que facilitan el análisis de datos, normalmente grandes conjuntos de datos empresariales, mediante el uso de matemáticas, 
   estadísticas y otros medios.
 - **Blockchain**: Productos que facilitan el proceso de registro de transacciones y seguimiento de activos en una red empresarial.
