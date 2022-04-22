@@ -68,12 +68,32 @@ IBM Cloud Satellite lo ayuda a implementar y ejecutar aplicaciones de manera uni
 
 - Los desarrolladores pueden utilizar los servicios de nube de IBM para programar e implementar muchos tipos de aplicaciones, ya sea en la nube pública o 
   en las instalaciones.
+
+----
+
 - Admite los lenguajes de programación y scripts más populares, incluidos Python, PHP, Java, Node.js, etc.
+
+----
+
 - Construcción de varios tipos de bases de datos, desde SQL hasta NoSQL.
+
+----
+
 - Creación de soluciones de inteligencia artificial y aprendizaje automático, reconocimiento visual robótico y API de procesamiento de lenguaje natural.
+
+----
+
 - Implementación de soluciones basadas en tecnología Blockchain.
+
+----
+
 - Implementar una sólida seguridad en la nube hasta el núcleo.
+
+----
+
 - Implementar un enfoque de precios de pago por uso.
+
+----
 
 ### Productos de servicios en la nube:
 - ***Productos recomendados***: Recomendaciones basadas en recursos de su cuenta y sus interacciones en IBM Cloud
