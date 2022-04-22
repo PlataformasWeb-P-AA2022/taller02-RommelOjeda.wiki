@@ -58,6 +58,8 @@ IBM Cloud Satellite lo ayuda a implementar y ejecutar aplicaciones de manera uni
 
 `Con la computación en la nube de IBM, las empresas y organizaciones pueden elegir entre muchos recursos, que se construyen para las necesidades informáticas de alto rendimiento`, como:
 
+----
+
 - Implementar y acceder a recursos de TI virtualizados, incluidos no solo el almacenamiento en la nube, sino también la red y la potencia informática.
 
 ----
