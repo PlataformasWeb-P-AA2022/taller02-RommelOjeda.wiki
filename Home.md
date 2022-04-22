@@ -11,3 +11,7 @@
 International Business Machines Corp. es una empresa de tecnología de la información que proporciona soluciones integradas que aprovechan la tecnología de la información y el conocimiento de los procesos comerciales. Opera a través de los siguientes segmentos: Cloud & Cognitive Software, Global Business Services, Global Technology Services, Systems y Global Financing. 
 
 ![alt text](https://assets.cloud.im/prod/ux1/images/logos/ibm/ibm-2x.png "Logo IBM")
+
+### Tipos:
+
+- Public Cloud: La nube pública de IBM se creó sobre una base de software de código abierto. Los empleados de IBM Cloud han sido importantes contribuyentes desde hace mucho tiempo a proyectos clave nativos y de código abierto de la nube, incluidos Kubernetes , Istio y Knative . La fuerza del compromiso de IBM con el ecosistema de código abierto proporciona a sus clientes de la nube herramientas de desarrollo flexibles y acceso a recursos sin depender de un proveedor.
