@@ -67,3 +67,24 @@ Con la computación en la nube de IBM, las empresas y organizaciones pueden eleg
 - Implementación de soluciones basadas en tecnología Blockchain.
 - Implementar una sólida seguridad en la nube hasta el núcleo.
 - Implementar un enfoque de precios de pago por uso.
+
+### Productos de servicios en la nube:
+- **Productos recomendados**: Recomendaciones basadas en recursos de su cuenta y sus interacciones en IBM Cloud
+- **IA / Aprendizaje automático**:Productos que permiten que los sistemas aprendan de datos en lugar de que lo hagan a través de programación explícita.
+- **Analítica**: Productos que facilitan el análisis de datos, normalmente grandes conjuntos de datos empresariales, mediante el uso de matemáticas, 
+  estadísticas y otros medios.
+- **Blockchain**: Productos que facilitan el proceso de registro de transacciones y seguimiento de activos en una red empresarial.
+- **Cálculo**: Recursos de infraestructura que sirven de base para crear apps en la nube.
+- **Contenedores**:Una unidad estándar de software que empaqueta código y todas sus dependencias para que la app se ejecute de forma rápida y fiable 
+  desde un entorno de cálculo a otro.
+- **Bases de datos**:Productos que proporcionan cierto tipo de acceso a una base de datos sin tener que configurar hardware físico, instalar software o 
+  configurar información de rendimiento.
+- **Herramientas de desarrollador**: Productos que permiten desarrollar, probar y depurar software.
+- **Integración*: Productos que facilitan la conexión de datos, apps, API y dispositivos en una organización para ser más eficiente, productiva y ágil
+- **Internet de las cosas**: Productos que permiten recibir y transferir datos entre redes inalámbricas sin la intervención humana
+- **Registro y supervisión**: Productos que permiten almacenar, buscar, analizar y supervisar datos y sucesos de registro. Así como, productos que 
+  permiten revisar y gestionar el flujo de trabajo y los procesos operativos que se registran.
+- **Móvil**: Productos con una utilidad específica o especial para creaciones de usuarios que se van a utilizar en dispositivos móviles.
+- **Gestión de redes**: Productos que admiten o aumentan el enlace de sistemas para que puedan funcionar de forma interactiva.
+- **Seguridad**: Productos que proporcionan la protección de datos almacenados de robos, fugas y supresiones.
+- **Almacenamiento**: 	Productos que dan soporte a la creación, lectura, actualización y supresión de datos.
