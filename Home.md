@@ -55,9 +55,15 @@ IBM Cloud Satellite lo ayuda a implementar y ejecutar aplicaciones de manera uni
 
 ### Características IBM Cloud:
 
-- **EFICIENCIA**: Lanzar tus aplicaciones al mercado rápidamente, sin preocuparse por los costes de infraestructura.
-- **ESCALABILIDAD**: La infraestructura cloud se escala on demand para dar soporte a las cargas de trabajo fluctuantes.
-- **ALMACENAMIENTO**: Soluciones de almacenamiento público, privado o híbrido, en función de las necesidades.
-- **SEGURIDAD**: Los fallos de hardware no provocan la pérdida de datos gracias a los sistemas de seguridad en red.
-- **FLEXIBILIDAD**: Ajusta tus servicios según las necesidades y personaliza las aplicaciones desde cualquier sitio.
-- **AHORRO**: Utiliza recursos remotos, las organizaciones se ahorran el coste de los servidores y otros equipos.
+Con la computación en la nube de IBM, las empresas y organizaciones pueden elegir entre muchos recursos, que se construyen para las necesidades informáticas de alto rendimiento, como:
+
+- Implementar y acceder a recursos de TI virtualizados, incluidos no solo el almacenamiento en la nube, sino también la red y la potencia informática.
+- Elegir entre servidores bare-metal o virtuales (PaaS) basados ​​en la plataforma en la nube Cloud Foundry.
+- Los desarrolladores pueden utilizar los servicios de nube de IBM para programar e implementar muchos tipos de aplicaciones, ya sea en la nube pública o 
+  en las instalaciones.
+- Admite los lenguajes de programación y scripts más populares, incluidos Python, PHP, Java, Node.js, etc.
+- Construcción de varios tipos de bases de datos, desde SQL hasta NoSQL.
+- Creación de soluciones de inteligencia artificial y aprendizaje automático, reconocimiento visual robótico y API de procesamiento de lenguaje natural.
+- Implementación de soluciones basadas en tecnología Blockchain.
+- Implementar una sólida seguridad en la nube hasta el núcleo.
+- Implementar un enfoque de precios de pago por uso.
