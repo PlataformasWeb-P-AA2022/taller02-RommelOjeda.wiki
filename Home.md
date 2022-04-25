@@ -12,20 +12,25 @@ Google es la página web más popular del mundo y el motor de búsqueda más uti
 
 ![alt text](https://infos-geek.com/wp-content/uploads/2020/10/activer-desactiver-ok-google-assistant4.png?ezimgfmt=rs:256x256/rscb78/ng:webp/ngcb78 "Google IBM")
 
-### Tipos:
+### Tipos**:
 
-### Nube abierta:
+- ### **Nube abierta:
 
-Gracias a la nube abierta, es posible migrar los servicios de Google Cloud a distintas ubicaciones físicas, como on‐premise, a varias nubes públicas y al perímetro. Al mismo tiempo, Google Cloud se hace cargo de las operaciones, la gobernanza de datos y la transformación de los servicios.
+        Gracias a la nube abierta, es posible migrar los servicios de Google Cloud a distintas ubicaciones físicas, como on‐premise, a varias nubes 
+        públicas y al perímetro. Al mismo tiempo, Google Cloud se hace cargo de las operaciones, la gobernanza de datos y la transformación de los 
+        servicios.
 
-### Nube hibrida:
+- ### **Nube hibrida**:
 
-Las soluciones de nube híbrida incluyen aplicaciones o sus componentes (como recursos de computación, redes y almacenamiento) cuando se despliegan en nubes públicas y privadas. A los servidores on‐premise también se les suele denominar nubes privadas.
-El enfoque de nube híbrida es una de las configuraciones de infraestructura que más se usa actualmente, ya que puedes aprovechar tus servidores on-premise y las opciones de nube pública, como Google Cloud.
+        Las soluciones de nube híbrida incluyen aplicaciones o sus componentes (como recursos de computación, redes y almacenamiento) cuando se 
+        despliegan en nubes públicas y privadas. A los servidores on‐premise también se les suele denominar nubes privadas.
+        El enfoque de nube híbrida es una de las configuraciones de infraestructura que más se usa actualmente, ya que puedes aprovechar tus servidores 
+        on-premise y las opciones de nube pública, como Google Cloud.
 
-### Caracteristicas:
+- ### **Características**:
 
-Google Cloud consiste en un conjunto de recursos físicos, como computadoras y unidades de disco duro, y recursos virtuales, como máquinas virtuales (VM), que se encuentran en los centros de datos de Google en todo el mundo.
+        Google Cloud consiste en un conjunto de recursos físicos, como computadoras y unidades de disco duro, y recursos virtuales, como máquinas 
+        virtuales (VM), que se encuentran en los centros de datos de Google en todo el mundo.
 
 Cada centro de datos está ubicado en una región.
 
