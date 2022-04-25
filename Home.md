@@ -7,7 +7,7 @@
 
 ### Tipos, características y productos de servicios en la nube que ofrecen **Google** e **IBM**
 
-### Google:
+- ### **Google**:
 Google es la página web más popular del mundo y el motor de búsqueda más utilizado a nivel mundial. Se trata de una organización subsidiaria de la multinacional americana Alphabet Inc, que gira en torno al popular motor de búsqueda de la empresa.
 
 ![alt text](https://infos-geek.com/wp-content/uploads/2020/10/activer-desactiver-ok-google-assistant4.png?ezimgfmt=rs:256x256/rscb78/ng:webp/ngcb78 "Google IBM")
