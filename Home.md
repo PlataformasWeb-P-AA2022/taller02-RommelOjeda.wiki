@@ -10,7 +10,7 @@
 ### Google:
 Google es la página web más popular del mundo y el motor de búsqueda más utilizado a nivel mundial. Se trata de una organización subsidiaria de la multinacional americana Alphabet Inc, que gira en torno al popular motor de búsqueda de la empresa.
 
-![alt text](https://www.google.com/search?q=google&tbm=isch&hl=es-419&tbs=ic:trans%2Cisz:i&sa=X&ved=0CAMQpwVqFwoTCIiz-rj8rfcCFQAAAAAdAAAAABAC&biw=1519&bih=796#imgrc=CAN2a9julVsy3M "Google IBM")
+![alt text](https://infos-geek.com/wp-content/uploads/2020/10/activer-desactiver-ok-google-assistant4.png?ezimgfmt=rs:256x256/rscb78/ng:webp/ngcb78 "Google IBM")
 
 ### Tipos:
 
