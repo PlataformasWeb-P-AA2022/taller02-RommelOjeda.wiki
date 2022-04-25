@@ -29,6 +29,8 @@ Google es la página web más popular del mundo y el motor de búsqueda más uti
 
 ### **Características**:
 
+----
+
 - Google Cloud consiste en un conjunto de recursos físicos, como computadoras y unidades de disco duro, y recursos virtuales, como máquinas virtuales (VM), que se encuentran en los centros de datos de Google en todo el mundo.
 
 ----
