@@ -189,6 +189,7 @@ IBM Cloud Satellite lo ayuda a implementar y ejecutar aplicaciones de manera uni
 - ***Almacenamiento***: Productos que dan soporte a la creación, lectura, actualización y supresión de datos.
 
 ### Bibliografía:
+- Cloud Computing Services |. (z.d.). Google Cloud. Geraadpleegd op 25 april 2022, van https://cloud.google.com/
 - Vennam, S. (n.d.). Hybrid-cloud. Ibm.Com. Retrieved April 22, 2022, from https://www.ibm.com/cloud/learn/hybrid-cloud
 - IBM Cloud Education. (n.d.-b). What is public cloud. Ibm.Com. Retrieved April 22, 2022, from https://www.ibm.com/cloud/learn/public-cloud
 - IBM Cloud Education. (n.d.-a). What is distributed cloud. Ibm.Com. Retrieved April 22, 2022, from https://www.ibm.com/cloud/learn/distributed-cloud
