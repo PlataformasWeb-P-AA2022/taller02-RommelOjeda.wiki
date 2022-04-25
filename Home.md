@@ -31,13 +31,23 @@ Google es la página web más popular del mundo y el motor de búsqueda más uti
 
 - Google Cloud consiste en un conjunto de recursos físicos, como computadoras y unidades de disco duro, y recursos virtuales, como máquinas virtuales (VM), que se encuentran en los centros de datos de Google en todo el mundo.
 
+----
+
 - Cada centro de datos está ubicado en una región.
+
+----
 
 - Cada región es una colección de zonas aisladas entre sí dentro de cada región.
 
+----
+
 - Estas zonas se identifican mediante nombres que combinan una letra identificadora con el nombre de la región.
 
+----
+
 - Esta distribución de los recursos brinda varios beneficios, que incluyen redundancia en caso de fallas y menor latencia, ya que los recursos se encuentran más cerca de los clientes.
+
+----
 
 ### Productos:
 
