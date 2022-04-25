@@ -27,18 +27,17 @@ Google es la página web más popular del mundo y el motor de búsqueda más uti
         El enfoque de nube híbrida es una de las configuraciones de infraestructura que más se usa actualmente, ya que puedes aprovechar tus servidores 
         on-premise y las opciones de nube pública, como Google Cloud.
 
-- ### **Características**:
+### **Características**:
 
-        Google Cloud consiste en un conjunto de recursos físicos, como computadoras y unidades de disco duro, y recursos virtuales, como máquinas 
-        virtuales (VM), que se encuentran en los centros de datos de Google en todo el mundo.
+- Google Cloud consiste en un conjunto de recursos físicos, como computadoras y unidades de disco duro, y recursos virtuales, como máquinas virtuales (VM), que se encuentran en los centros de datos de Google en todo el mundo.
 
-Cada centro de datos está ubicado en una región.
+- Cada centro de datos está ubicado en una región.
 
-Cada región es una colección de zonas aisladas entre sí dentro de cada región.
+- Cada región es una colección de zonas aisladas entre sí dentro de cada región.
 
-Estas zonas se identifican mediante nombres que combinan una letra identificadora con el nombre de la región.
+- Estas zonas se identifican mediante nombres que combinan una letra identificadora con el nombre de la región.
 
-Esta distribución de los recursos brinda varios beneficios, que incluyen redundancia en caso de fallas y menor latencia, ya que los recursos se encuentran más cerca de los clientes.
+- Esta distribución de los recursos brinda varios beneficios, que incluyen redundancia en caso de fallas y menor latencia, ya que los recursos se encuentran más cerca de los clientes.
 
 ### Productos:
 
